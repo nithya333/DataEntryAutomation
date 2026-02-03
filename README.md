@@ -57,7 +57,7 @@ Open `config.json` with Notepad and paste your values:
 {
     "url": "[https://vtuapi.internyet.in/api/v1/student/internship-diaries/store](https://vtuapi.internyet.in/api/v1/student/internship-diaries/store)",
     "cookie": "PASTE_YOUR_LONG_COOKIE_STRING_HERE",
-    "internship_id": 10133,
+    "internship_id": 99999,
     "csv_filename": "data.csv",
     "min_sleep": 2,
     "max_sleep": 5
