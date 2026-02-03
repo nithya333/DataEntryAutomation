@@ -1,0 +1,8 @@
+{
+    "url": "https://vtuapi.internyet.in/api/v1/student/internship-diaries/store",
+    "cookie": "COOKIE_FROM_BROWSER",
+    "internship_id": 999999,
+    "csv_filename": "sample_data.csv",
+    "min_sleep": 2,
+    "max_sleep": 5
+}
